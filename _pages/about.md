@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 Hello, I am Jaeyeul Kim, a Ph.D. student in the Department of Electrical Engineering and Computer Science (EECS) at DGIST in South Korea.
-I am conducting research on autonomous driving under the supervision of Prof. [Sunghoon Im](https://sunghoonim.github.io/) at the [DGIST Computer Vision Lab](https://cvlab.dgist.ac.kr/).
+I am conducting research on autonomous driving under the supervision of Prof. [Sunghoon Im](https://sunghoonim.github.io/) at the [DGIST Computer Vision Lab](https://rv.kaist.ac.kr/).
 Specifically, I have worked on LiDAR-based segmentation, detection, tracking, and forecasting.
 My current research interest is in autonomous vehicle planning.
 
